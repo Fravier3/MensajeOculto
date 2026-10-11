@@ -19,3 +19,10 @@ Imágenes de Paola creadas con ImageGen integrado usando el sprite original como
 Prompts: conducir montada en moto roja y blanca, vista lateral derecha; saltar manteniendo mujer y moto con la rueda delantera elevada y una pose distinta; caer fuera del asiento junto a la moto de lado, sin heridas gráficas. Conservación estricta de identidad, físico y ropa entre poses.
 
 Los seis obstáculos son cono, barrera, goma, caja, piedras y zafacón, generados como atlas ilustrado de carretera. Las imágenes anteriores de patineta se conservan en el historial y como recursos anteriores.
+
+## Icono y pantalla de inicio en iPhone
+Abre https://fravier3.github.io/JuegoPao/ en Safari, pulsa Compartir y elige **Añadir a pantalla de inicio**. El acceso se llama Moto Run y usa el icono de la moto roja y blanca. Si ya tenías un acceso con el icono anterior, elimínalo de la pantalla de inicio y vuelve a añadirlo desde Safari.
+
+Icono creado con ImageGen integrado. Prompt: icono cuadrado de juego móvil con una moto deportiva roja y blanca en perspectiva de tres cuartos, render 3D pulido, fondo azul profundo, silueta legible a tamaño pequeño, sin piloto, texto ni marcas. PNG opaco a sangre, sin esquinas redondeadas incorporadas.
+
+Archivos: `icons/moto-1024.png` (original), `icons/moto-180.png` (iPhone), `icons/moto-192.png`, `icons/moto-512.png` y `icons/moto-32.png`. El manifiesto abre el juego en modo independiente.
